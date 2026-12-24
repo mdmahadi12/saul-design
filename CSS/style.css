@@ -1,0 +1,64 @@
+/* all common css starts here */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+ol,ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+.container{
+    
+    width: 1320px;
+    margin: 0 auto;
+}
+
+/* all common css ends here */
+
+/* headerPart start here */
+#headPart{
+    padding: 48px 0;
+    background-color: #222831;
+    border-bottom: 1px solid rgba(238,238,238,0.1);
+}
+.headerContent{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+
+}
+.menu ul{
+    display: flex;
+    gap: 48px;
+}
+.menu ul a{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #EEEEEE;
+}
+.logo a h2{
+    color: #EEEEEE;
+}
+/* headerPart end here */
+#bannerPart{
+    background-color: #222831;
+    padding-top: 163px;
+    padding-bottom: 73px;
+}
+.bannerLeft h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 96px;
+    line-height: 96px;
+    color: #FFFFFF;
+    width: 586px;
+}
+.bannerLeft h1 span{
+    color: #00ADB5;
+}
